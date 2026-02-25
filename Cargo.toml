@@ -1,10 +1,10 @@
 [package]
 name = "axioma"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["Rhetro <rhetro@rhetroxc.com>"]
 description = "Compile-time declarative macros for static JSON-to-Matrix topology projection."
-license = "MIT"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/rhetro/axioma"
 readme = "README.md"
 keywords = ["json", "macro", "matrix", "compile-time", "static"]
